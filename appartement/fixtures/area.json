@@ -1,0 +1,35 @@
+[
+ {
+  "area_name__ar_": "النسيم",
+  "area_name__en_": "Al Naseem",
+  "area_picture": "/files/232.png",
+  "city__ar_": "الرياض",
+  "city__en_": "Riyadh",
+  "docstatus": 0,
+  "doctype": "Area",
+  "modified": "2026-02-17 13:31:00.428493",
+  "name": "AREA-000014"
+ },
+ {
+  "area_name__ar_": "القدية",
+  "area_name__en_": "Qiddiya",
+  "area_picture": "/files/Qiddiya ++.png",
+  "city__ar_": "الرياض",
+  "city__en_": "Riyadh",
+  "docstatus": 0,
+  "doctype": "Area",
+  "modified": "2025-06-28 16:59:33.284785",
+  "name": "AREA-000013"
+ },
+ {
+  "area_name__ar_": "النظيم",
+  "area_name__en_": "Al Nadheem",
+  "area_picture": "/files/nazim_resized_blurpad_517x675 (1).png",
+  "city__ar_": "الرياض",
+  "city__en_": "Riyadh",
+  "docstatus": 0,
+  "doctype": "Area",
+  "modified": "2026-02-18 16:17:31.180429",
+  "name": "AREA-000012"
+ }
+]

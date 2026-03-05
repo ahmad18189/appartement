@@ -1,0 +1,22 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Company Phone",
+  "modified": "2025-06-25 17:44:36.880921",
+  "name": "umjvktona3",
+  "parent": "Contact Info",
+  "parentfield": "company_phones",
+  "parenttype": "Contact Info",
+  "phone_number": "(+966)559189168"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Company Phone",
+  "modified": "2025-06-25 17:44:36.914504",
+  "name": "ookq2qldcj",
+  "parent": "Contact Info",
+  "parentfield": "company_phones",
+  "parenttype": "Contact Info",
+  "phone_number": "(+966)559189168"
+ }
+]

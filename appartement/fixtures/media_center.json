@@ -1,0 +1,41 @@
+[
+ {
+  "category": "News / أخبار",
+  "content__ar_": "<div class=\"ql-editor read-mode\"><p class=\"ql-direction-rtl\" style=\"text-align: justify;\">يوفر مشروع مستودعات الرياض حلول تخزين حديثة للشركات، مع تصميم مرن وخدمات ذكية تدعم مختلف القطاعات التجارية والصناعية.</p></div>",
+  "content__en_": "<div class=\"ql-editor read-mode\"><p>The Riyadh Warehouses Project provides modern storage solutions for businesses, featuring flexible design and smart services that support various commercial and industrial sectors.</p></div>",
+  "created_at": "2025-06-24",
+  "docstatus": 0,
+  "doctype": "Media Center",
+  "modified": "2025-06-25 00:03:42.721936",
+  "name": "BLOG-000005",
+  "thumbnail": "/files/news 1.png",
+  "title__ar_": "مستودعات ذكية تدعم التجارة والنمو في الرياض",
+  "title__en_": "Smart Warehouses Supporting Trade and Growth in Riyadh"
+ },
+ {
+  "category": "News / أخبار",
+  "content__ar_": "<div class=\"ql-editor read-mode\"><p>يقع فندق TerraVera وسط مشاريع ترفيهية عالمية في القدية، ويوفر إقامة فاخرة تجمع بين الراحة والترفيه في وجهة سياحية واعدة.</p></div>",
+  "content__en_": "<div class=\"ql-editor read-mode\"><p style=\"direction: ltr;\">TerraVera Hotel is located at the heart of world-class entertainment developments in Qiddiya, offering luxurious accommodation that blends comfort and leisure in a promising tourist destination.</p><p style=\"direction: ltr;\"><br></p></div>",
+  "created_at": "2025-06-25",
+  "docstatus": 0,
+  "doctype": "Media Center",
+  "modified": "2025-06-25 00:08:21.918986",
+  "name": "BLOG-000007",
+  "thumbnail": "/files/news4.png",
+  "title__ar_": "فندق TerraVera: ضيافة فاخرة في القدية",
+  "title__en_": "TerraVera Hotel: Luxury Hospitality in Qiddiya"
+ },
+ {
+  "category": "Announcement / اعلان",
+  "content__ar_": "<div class=\"ql-editor read-mode\"><p>يقدم مشروع النسيم فيلات سكنية تجمع بين التصميم الحديث والمرافق المتكاملة، لتلبية احتياجات العائلات السعودية في بيئة آمنة ومريحة.</p></div>",
+  "content__en_": "<div class=\"ql-editor read-mode\"><p>The Al-Naseem Project offers residential villas that combine modern design with integrated facilities, tailored to meet the needs of Saudi families in a safe and comfortable environment.</p><p><br></p><p><br></p></div>",
+  "created_at": "2025-06-24",
+  "docstatus": 0,
+  "doctype": "Media Center",
+  "modified": "2025-06-25 00:04:04.228663",
+  "name": "BLOG-000006",
+  "thumbnail": "/files/news 2.png",
+  "title__ar_": "مشروع النسيم: فيلات سكنية عصرية في قلب الرياض",
+  "title__en_": "Al-Naseem Project: Modern Residential Villas in the Heart of Riyadh"
+ }
+]
