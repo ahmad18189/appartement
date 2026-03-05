@@ -1,0 +1,136 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "CONTACT-.######",
+  "creation": "2025-03-22 02:34:52.409757",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "full_name",
+    "column_break_rebp",
+    "phone",
+    "column_break_cvub",
+    "status",
+    "section_break_txbw",
+    "email",
+    "column_break_zgmq",
+    "project",
+    "column_break_telb",
+    "created_at",
+    "section_break_lhxn",
+    "message"
+  ],
+  "fields": [
+    {
+      "fieldname": "full_name",
+      "fieldtype": "Data",
+      "in_filter": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Full Name"
+    },
+    {
+      "fieldname": "column_break_rebp",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Phone"
+    },
+    {
+      "fieldname": "section_break_txbw",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "in_filter": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Email"
+    },
+    {
+      "fieldname": "column_break_zgmq",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "project",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Subject"
+    },
+    {
+      "fieldname": "column_break_telb",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "created_at",
+      "fieldtype": "Date",
+      "label": "Created At"
+    },
+    {
+      "fieldname": "section_break_lhxn",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "message",
+      "fieldtype": "Long Text",
+      "label": "Message"
+    },
+    {
+      "fieldname": "column_break_cvub",
+      "fieldtype": "Column Break"
+    },
+    {
+      "default": "Unread / \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621\u0629",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Status",
+      "options": "Unread / \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621\u0629\nRead / \u0645\u0642\u0631\u0648\u0621\u0629"
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2025-04-24 12:23:18.256833",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "Contact Us",
+  "naming_rule": "Expression (old style)",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Website Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "search_fields": "full_name",
+  "show_name_in_global_search": 1,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "full_name"
+}

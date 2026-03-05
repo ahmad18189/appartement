@@ -1,0 +1,88 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2025-03-26 09:52:22.099738",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "address__en_",
+    "column_break_ypvd",
+    "address__ar_",
+    "section_break_xgmi",
+    "company_emails",
+    "section_break_pvlv",
+    "company_phones"
+  ],
+  "fields": [
+    {
+      "fieldname": "address__en_",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Address ( EN )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_ypvd",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "address__ar_",
+      "fieldtype": "Data",
+      "label": "Address ( AR )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_xgmi",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "company_emails",
+      "fieldtype": "Table",
+      "label": "Company Emails",
+      "options": "Company Email"
+    },
+    {
+      "fieldname": "section_break_pvlv",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "company_phones",
+      "fieldtype": "Table",
+      "label": "Company Phones",
+      "options": "Company Phone"
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "issingle": 1,
+  "links": [],
+  "modified": "2025-04-24 12:23:38.661355",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "Contact Info",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "Website Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}

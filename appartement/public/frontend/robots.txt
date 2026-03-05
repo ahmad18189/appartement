@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://real-estate-website-omega-cyan.vercel.app/sitemap.xml 

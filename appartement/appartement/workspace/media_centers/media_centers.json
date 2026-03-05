@@ -1,0 +1,38 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"igmrQgU0Dq\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Access</b><b></b></span>\",\"col\":12}},{\"id\":\"MV9tvWqzHJ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Media Center\",\"col\":3}}]",
+ "creation": "2025-04-04 06:32:27.985043",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "milestone",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Media Centers",
+ "links": [],
+ "modified": "2025-04-13 06:12:47.377029",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "Media Centers",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Dashboards",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 5.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Media Center",
+   "link_to": "Media Center",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Media Centers"
+}

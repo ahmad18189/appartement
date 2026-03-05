@@ -1,0 +1,26 @@
+{
+  "content": null,
+  "creation": "2025-04-27 23:29:50.695014",
+  "docstatus": 0,
+  "doctype": "Page",
+  "idx": 0,
+  "modified": "2025-04-27 23:29:50.695014",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "google-analytics",
+  "owner": "Administrator",
+  "page_name": "google-analytics",
+  "roles": [
+    {
+      "role": "System Manager"
+    },
+    {
+      "role": "Website Manager"
+    }
+  ],
+  "script": null,
+  "standard": "Yes",
+  "style": null,
+  "system_page": 0,
+  "title": "Google Analytics"
+}

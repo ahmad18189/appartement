@@ -1,0 +1,192 @@
+/*===============================================
+	All Colors Option 
+================================================ */
+.theme-bg.call-to-act-wrap {
+  background: #2196f3;
+}
+
+html,
+body {
+  scroll-behavior: auto !important;
+}
+
+:root {
+  --primary-color: #bfa05d;
+  --dark-color: #000000;
+}
+
+/* Set all text to dark color by default */
+body {
+  color: var(--dark-color) !important;
+}
+
+p,
+span,
+li,
+a,
+label,
+div,
+td,
+th,
+.text-normal,
+.ipn-subtitle,
+.cn-info-title,
+.cn-info-content p,
+.dropdown-item {
+  color: var(--dark-color) !important;
+}
+
+/* Primary color (Gold) */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background: #a8894a !important;
+  border-color: #a8894a !important;
+}
+
+.btn-outline-primary {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  background: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.bg-dot.primary {
+  background-image: radial-gradient(
+    var(--primary-color) 2px,
+    transparent 2.5px
+  );
+}
+
+.bg-line.primary {
+  background: repeating-linear-gradient(
+    -55deg,
+    rgba(255, 255, 255, 0) 0.8px,
+    var(--primary-color) 1.6px,
+    var(--primary-color) 3px,
+    rgba(255, 255, 255, 0) 3.8px,
+    rgba(255, 255, 255, 0) 10px
+  );
+}
+
+/* Dark color (Black) */
+.text-dark {
+  color: var(--dark-color) !important;
+}
+
+.bg-dark {
+  background-color: var(--dark-color) !important;
+}
+
+.btn-dark {
+  background: var(--dark-color);
+  border-color: var(--dark-color);
+}
+
+.btn-dark:hover,
+.btn-dark:focus,
+.btn-dark:active {
+  background: #333333 !important;
+  border-color: #333333 !important;
+}
+
+.btn-outline-dark {
+  border-color: var(--dark-color);
+  color: var(--dark-color);
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus,
+.btn-outline-dark:active {
+  background: var(--dark-color) !important;
+  border-color: var(--dark-color) !important;
+}
+
+/* Headings with dark color */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading,
+.title {
+  color: var(--dark-color) !important;
+}
+
+/* Theme background for elements using theme-bg class */
+.theme-bg {
+  background-color: var(--primary-color) !important;
+}
+
+.theme-bg.call-to-act-wrap {
+  background: var(--primary-color);
+}
+
+/* Theme text color */
+.theme-text {
+  color: var(--primary-color) !important;
+}
+
+/* Exceptions - elements that should keep their original colors */
+.btn-primary,
+.btn-success,
+.btn-info,
+.btn-warning,
+.btn-danger,
+.text-white,
+.white-link,
+.text-light,
+.theme-bg * {
+  color: inherit !important;
+}
+
+.btn-light-primary {
+  color: var(--primary-color) !important;
+}
+
+/* Contact page specific elements */
+.page-title-content h2,
+.page-title-content span,
+.contact-info h2,
+.contact-info p,
+.cn-info-content h4,
+.cn-info-content span,
+.form-group label {
+  color: var(--dark-color) !important;
+}
+
+/* Form and interactive elements */
+input,
+select,
+textarea,
+.form-control,
+button:not(.btn-primary):not(.btn-success):not(.btn-info):not(.btn-warning):not(
+    .btn-danger
+  ) {
+  color: var(--dark-color) !important;
+}
+
+/* Force dark text even when elements have other classes */
+.dark-text,
+.dark-text * {
+  color: var(--dark-color) !important;
+}

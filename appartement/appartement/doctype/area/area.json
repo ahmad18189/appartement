@@ -1,0 +1,88 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "AREA-.######",
+  "creation": "2025-03-22 04:40:00.844217",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "area_name__en_",
+    "area_name__ar_",
+    "city__en_",
+    "city__ar_",
+    "area_picture"
+  ],
+  "fields": [
+    {
+      "fieldname": "area_name__en_",
+      "fieldtype": "Data",
+      "label": "Area Name ( En )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "area_name__ar_",
+      "fieldtype": "Data",
+      "label": "Area Name ( AR )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "city__en_",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "City ( En )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "city__ar_",
+      "fieldtype": "Data",
+      "label": "City ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "area_picture",
+      "fieldtype": "Attach Image",
+      "label": "Area Picture"
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2025-04-24 12:22:44.572871",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "Area",
+  "naming_rule": "Expression (old style)",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Website Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "search_fields": "area_name__en_",
+  "show_name_in_global_search": 1,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "area_name__en_"
+}

@@ -1,0 +1,205 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2025-03-20 14:53:44.341152",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "section_break_ttco",
+    "title__en_",
+    "section_break_vwtb",
+    "title__ar_",
+    "section_break_hxxi",
+    "ceo_message__en_",
+    "section_break_ljkm",
+    "ceo_message__ar_",
+    "principles_tab",
+    "vision",
+    "mission",
+    "goals",
+    "values",
+    "column_break_cgyf",
+    "vision__ar_",
+    "mission__ar_",
+    "goals__ar_",
+    "values__ar_",
+    "attachments_tab",
+    "section_break_qttf",
+    "ceo_image",
+    "column_break_zioe",
+    "intro_video",
+    "column_break_uksq",
+    "profile"
+  ],
+  "fields": [
+    {
+      "fieldname": "section_break_ttco",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "title__en_",
+      "fieldtype": "Long Text",
+      "in_list_view": 1,
+      "label": "Title ( En )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_hxxi",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "title__ar_",
+      "fieldtype": "Long Text",
+      "in_list_view": 1,
+      "label": "Title ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ceo_message__en_",
+      "fieldtype": "Text Editor",
+      "in_list_view": 1,
+      "label": "CEO Message ( En )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ceo_message__ar_",
+      "fieldtype": "Text Editor",
+      "in_list_view": 1,
+      "label": "CEO Message ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_vwtb",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "section_break_ljkm",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "section_break_qttf",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "intro_video",
+      "fieldtype": "Attach",
+      "label": "Intro Video",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_zioe",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "ceo_image",
+      "fieldtype": "Attach Image",
+      "label": "CEO Image",
+      "reqd": 1
+    },
+    {
+      "fieldname": "profile",
+      "fieldtype": "Attach",
+      "label": "Profile",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_uksq",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "vision",
+      "fieldtype": "Text",
+      "label": "Vision",
+      "reqd": 1
+    },
+    {
+      "fieldname": "attachments_tab",
+      "fieldtype": "Tab Break",
+      "label": "Attachments"
+    },
+    {
+      "fieldname": "principles_tab",
+      "fieldtype": "Tab Break",
+      "label": "Principles"
+    },
+    {
+      "fieldname": "mission",
+      "fieldtype": "Text",
+      "label": "Mission",
+      "reqd": 1
+    },
+    {
+      "fieldname": "goals",
+      "fieldtype": "Text",
+      "label": "Goals",
+      "reqd": 1
+    },
+    {
+      "fieldname": "values",
+      "fieldtype": "Text",
+      "label": "Values",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_cgyf",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "vision__ar_",
+      "fieldtype": "Text",
+      "label": "Vision ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "mission__ar_",
+      "fieldtype": "Text",
+      "label": "Mission ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "goals__ar_",
+      "fieldtype": "Text",
+      "label": "Goals ( Ar )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "values__ar_",
+      "fieldtype": "Text",
+      "label": "Values ( Ar )",
+      "reqd": 1
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "issingle": 1,
+  "links": [],
+  "modified": "2025-04-24 12:24:01.313000",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "About Us",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "print": 1,
+      "read": 1,
+      "role": "Website Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}

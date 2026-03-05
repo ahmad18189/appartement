@@ -1,0 +1,677 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "UNIT-.######",
+  "creation": "2025-03-22 08:33:51.566572",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "title__en_",
+    "column_break_iwzn",
+    "title__ar_",
+    "column_break_akku",
+    "unit_feature",
+    "section_break_vgvi",
+    "business_type__en_",
+    "floor_level",
+    "interior_finish",
+    "column_break_gnnr",
+    "business_type__ar_",
+    "private_toilet",
+    "licensed_activity",
+    "street_front",
+    "section_break_znrm",
+    "bathrooms",
+    "bedrooms",
+    "parking_spaces",
+    "equipped_kitchen",
+    "maid_room",
+    "private_garden",
+    "ready_to_operate",
+    "column_break_iyrm",
+    "balcony__terrace_",
+    "ground__upper_floor",
+    "balcony",
+    "floor",
+    "air_conditioned",
+    "sea_view",
+    "central_ac",
+    "private_pool",
+    "column_break_chcy",
+    "built_up_area",
+    "furnished",
+    "driver_room",
+    "parking_available",
+    "elevator",
+    "kitchenette",
+    "customer_parking",
+    "section_break_ormg",
+    "land_type",
+    "future_usage",
+    "planned",
+    "column_break_ktvb",
+    "ownership_type",
+    "utilities_available",
+    "street_access",
+    "section_break_ekrs",
+    "floor_type",
+    "warehouse_location",
+    "column_break_xthp",
+    "loading_gates",
+    "storage_license",
+    "fire_safety_system",
+    "section_break_eips",
+    "ceiling_height",
+    "workshop_loading_gate",
+    "workshop_license",
+    "industrial_electricity",
+    "column_break_fosg",
+    "number_of_rooms",
+    "ventilation_system",
+    "toilet_available",
+    "section_break_yxkn",
+    "price",
+    "column_break_nyqr",
+    "area_sqm",
+    "column_break_uqcr",
+    "ready_date",
+    "section_break_zwyx",
+    "project",
+    "project_name",
+    "project_name__ar_",
+    "column_break_pgea",
+    "status",
+    "property_status",
+    "column_break_vlou",
+    "type",
+    "unit_video",
+    "swimming_pool",
+    "section_break_ixpb",
+    "photos",
+    "location_tab",
+    "address__en_",
+    "column_break_jgxt",
+    "location__ar_",
+    "section_break_eggo",
+    "description__en_",
+    "column_break_jcir",
+    "description__ar_",
+    "amended_from"
+  ],
+  "fields": [
+    {
+      "fieldname": "title__en_",
+      "fieldtype": "Data",
+      "label": "Title ( EN ) ",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_break_yxkn",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "title__ar_",
+      "fieldtype": "Data",
+      "label": "Title ( AR ) "
+    },
+    {
+      "fieldname": "column_break_nyqr",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "price",
+      "fieldtype": "Currency",
+      "label": "Price",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_uqcr",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "section_break_zwyx",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "project",
+      "fieldtype": "Link",
+      "label": "Project",
+      "options": "Real Estate Project",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_pgea",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Available / \u0645\u062a\u0648\u0641\u0631\u0629\nReserved / \u0645\u062d\u062c\u0648\u0632\u0629\nSold / \u0645\u0628\u0627\u0639\u0629\nUnder Construction/ \u062a\u062d\u062a \u0627\u0644\u0627\u0646\u0634\u0627\u0621",
+      "reqd": 1
+    },
+    {
+      "fieldname": "location_tab",
+      "fieldtype": "Tab Break",
+      "label": "Location"
+    },
+    {
+      "fieldname": "address__en_",
+      "fieldtype": "Data",
+      "label": "Address ( EN )",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_jgxt",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "location__ar_",
+      "fieldtype": "Data",
+      "label": "Location ( AR )"
+    },
+    {
+      "fieldname": "section_break_eggo",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "description__en_",
+      "fieldtype": "Small Text",
+      "label": "description ( EN )"
+    },
+    {
+      "fieldname": "column_break_jcir",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "description__ar_",
+      "fieldtype": "Small Text",
+      "label": "description ( AR )"
+    },
+    {
+      "fieldname": "ready_date",
+      "fieldtype": "Date",
+      "label": "Ready Date"
+    },
+    {
+      "fieldname": "photos",
+      "fieldtype": "Table",
+      "label": "Photos",
+      "options": "Unit Gallery"
+    },
+    {
+      "fieldname": "section_break_ixpb",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "column_break_iwzn",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "unit_feature",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Unit Type",
+      "options": "Apartment / \u0634\u0642\u0629\nVilla / \u0641\u064a\u0644\u0627\nChalet / \u0634\u0627\u0644\u064a\u0647\nShop / \u0645\u062a\u062c\u0631\nLand / \u0623\u0631\u0636\nwarehouses / \u0645\u0633\u062a\u0648\u062f\u0639\u0627\u062a\nworkshops / \u0648\u0631\u0634\u0629",
+      "reqd": 1,
+      "set_only_once": 1
+    },
+    {
+      "fieldname": "column_break_akku",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "amended_from",
+      "fieldtype": "Link",
+      "label": "Amended From",
+      "no_copy": 1,
+      "options": "Property Units",
+      "print_hide": 1,
+      "read_only": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "section_break_znrm",
+      "fieldtype": "Section Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Villa\") || doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "bedrooms",
+      "fieldtype": "Int",
+      "label": "Bedrooms"
+    },
+    {
+      "fieldname": "column_break_iyrm",
+      "fieldtype": "Column Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Villa\") || doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "bathrooms",
+      "fieldtype": "Int",
+      "label": "Bathrooms"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "floor",
+      "fieldtype": "Int",
+      "label": "Floor"
+    },
+    {
+      "fieldname": "land_type",
+      "fieldtype": "Select",
+      "label": "Land Type",
+      "options": "Residential / \u0633\u0643\u0646\u064a\u0629\nCommercial / \u062a\u062c\u0627\u0631\u064a\u0629"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Shop\")",
+      "fieldname": "section_break_vgvi",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "business_type__en_",
+      "fieldtype": "Data",
+      "label": "Business Type ( En )"
+    },
+    {
+      "fieldname": "column_break_gnnr",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "business_type__ar_",
+      "fieldtype": "Data",
+      "label": "Business Type ( AR )"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "swimming_pool",
+      "fieldtype": "Check",
+      "label": "Swimming Pool"
+    },
+    {
+      "fieldname": "unit_video",
+      "fieldtype": "Attach",
+      "label": "Unit Video"
+    },
+    {
+      "fieldname": "column_break_vlou",
+      "fieldtype": "Column Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "balcony",
+      "fieldtype": "Int",
+      "label": "Balcony"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Villa\") || doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "furnished",
+      "fieldtype": "Check",
+      "label": "Furnished"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\") || doc.unit_feature.includes(\"Chalet\") || doc.unit_feature.includes(\"Shop\") || doc.unit_feature.includes(\"warehouses\")",
+      "fieldname": "air_conditioned",
+      "fieldtype": "Check",
+      "label": "Air Conditioned"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\")",
+      "fieldname": "equipped_kitchen",
+      "fieldtype": "Check",
+      "label": "Equipped Kitchen"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\")",
+      "fieldname": "parking_available",
+      "fieldtype": "Check",
+      "label": "Parking Available"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Apartment\")",
+      "fieldname": "elevator",
+      "fieldtype": "Check",
+      "label": "Elevator"
+    },
+    {
+      "fieldname": "column_break_chcy",
+      "fieldtype": "Column Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Land\")",
+      "fieldname": "section_break_ormg",
+      "fieldtype": "Section Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "built_up_area",
+      "fieldtype": "Float",
+      "label": "Built up Area"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "private_garden",
+      "fieldtype": "Check",
+      "label": "Private Garden",
+      "mandatory_depends_on": "eval:doc.unit_feature.includes(\"Villa\")"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "private_pool",
+      "fieldtype": "Check",
+      "label": "Private Pool"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "parking_spaces",
+      "fieldtype": "Float",
+      "label": "Parking Spaces"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "maid_room",
+      "fieldtype": "Check",
+      "label": "Maid Room"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "central_ac",
+      "fieldtype": "Check",
+      "label": "Central A/C"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Villa\")",
+      "fieldname": "driver_room",
+      "fieldtype": "Check",
+      "label": "Driver Room"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "balcony__terrace_",
+      "fieldtype": "Select",
+      "label": "Balcony / Terrace ?",
+      "options": "Balcony\nTerrace"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "sea_view",
+      "fieldtype": "Check",
+      "label": "Sea View"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "ground__upper_floor",
+      "fieldtype": "Select",
+      "label": "Ground / Upper Floor",
+      "options": "Ground\nUpper Floor"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Chalet\")",
+      "fieldname": "kitchenette",
+      "fieldtype": "Check",
+      "label": "Kitchenette"
+    },
+    {
+      "fieldname": "area_sqm",
+      "fieldtype": "Float",
+      "label": "Area (sqm) ",
+      "reqd": 1
+    },
+    {
+      "fieldname": "floor_level",
+      "fieldtype": "Int",
+      "label": "Floor Level"
+    },
+    {
+      "default": "0",
+      "fieldname": "street_front",
+      "fieldtype": "Check",
+      "label": "Street Front"
+    },
+    {
+      "default": "0",
+      "fieldname": "licensed_activity",
+      "fieldtype": "Check",
+      "label": "Licensed Activity"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Shop\")",
+      "fieldname": "ready_to_operate",
+      "fieldtype": "Check",
+      "label": "Ready to Operate"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"Shop\")",
+      "fieldname": "customer_parking",
+      "fieldtype": "Check",
+      "label": "Customer Parking"
+    },
+    {
+      "default": "0",
+      "fieldname": "interior_finish",
+      "fieldtype": "Check",
+      "label": "Interior Finish"
+    },
+    {
+      "default": "0",
+      "fieldname": "private_toilet",
+      "fieldtype": "Check",
+      "label": "Private Toilet"
+    },
+    {
+      "default": "0",
+      "fieldname": "street_access",
+      "fieldtype": "Check",
+      "label": "Street Access"
+    },
+    {
+      "fieldname": "column_break_ktvb",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "ownership_type",
+      "fieldtype": "Select",
+      "label": "Ownership Type",
+      "options": "Residential\nCommercial"
+    },
+    {
+      "fieldname": "future_usage",
+      "fieldtype": "Data",
+      "label": "Future Usage"
+    },
+    {
+      "default": "0",
+      "fieldname": "planned",
+      "fieldtype": "Check",
+      "label": "Planned"
+    },
+    {
+      "default": "0",
+      "fieldname": "utilities_available",
+      "fieldtype": "Check",
+      "label": "Utilities Available"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"warehouses\")",
+      "fieldname": "section_break_ekrs",
+      "fieldtype": "Section Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"warehouses\") || doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "ceiling_height",
+      "fieldtype": "Float",
+      "label": "Ceiling Height"
+    },
+    {
+      "fieldname": "floor_type",
+      "fieldtype": "Select",
+      "label": "Floor Type",
+      "options": "Hard Flooring\nSoft Flooring\nIndustrial & Outdoor Flooring"
+    },
+    {
+      "fieldname": "column_break_xthp",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "loading_gates",
+      "fieldtype": "Int",
+      "label": "Loading Gates"
+    },
+    {
+      "default": "0",
+      "fieldname": "storage_license",
+      "fieldtype": "Check",
+      "label": "Storage License"
+    },
+    {
+      "fieldname": "warehouse_location",
+      "fieldtype": "Data",
+      "label": "Warehouse Location"
+    },
+    {
+      "default": "0",
+      "fieldname": "fire_safety_system",
+      "fieldtype": "Check",
+      "label": "Fire Safety System"
+    },
+    {
+      "fieldname": "section_break_eips",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "column_break_fosg",
+      "fieldtype": "Column Break"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "number_of_rooms",
+      "fieldtype": "Int",
+      "label": "Number of Rooms"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "industrial_electricity",
+      "fieldtype": "Check",
+      "label": "Industrial Electricity"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "ventilation_system",
+      "fieldtype": "Check",
+      "label": "Ventilation System"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "workshop_license",
+      "fieldtype": "Check",
+      "label": "Workshop License"
+    },
+    {
+      "default": "0",
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "toilet_available",
+      "fieldtype": "Check",
+      "label": "Toilet Available"
+    },
+    {
+      "depends_on": "eval:doc.unit_feature.includes(\"workshop\")",
+      "fieldname": "workshop_loading_gate",
+      "fieldtype": "Int",
+      "label": "Workshop Loading Gate"
+    },
+    {
+      "fetch_from": "project.project_name",
+      "fieldname": "project_name",
+      "fieldtype": "Data",
+      "in_filter": 1,
+      "in_global_search": 1,
+      "in_list_view": 1,
+      "in_preview": 1,
+      "in_standard_filter": 1,
+      "label": "Project Name",
+      "read_only": 1
+    },
+    {
+      "default": "For Sell / \u0644\u0644\u0628\u064a\u0639",
+      "fieldname": "type",
+      "fieldtype": "Select",
+      "label": "Type",
+      "options": "For Sell / \u0644\u0644\u0628\u064a\u0639\nFor Rent / \u0644\u0644\u0623\u062c\u0627\u0631"
+    },
+    {
+      "default": "Draft / \u063a\u064a\u0631 \u0641\u0639\u0627\u0644",
+      "fieldname": "property_status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Property Status",
+      "options": "Submitted / \u0641\u0639\u0627\u0644\nDraft / \u063a\u064a\u0631 \u0641\u0639\u0627\u0644"
+    },
+    {
+      "fetch_from": "project.project_name__ar_",
+      "fieldname": "project_name__ar_",
+      "fieldtype": "Data",
+      "hidden": 1,
+      "label": "Project Name ( Ar )",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2025-05-07 08:03:33.647338",
+  "modified_by": "Administrator",
+  "module": "Appartement",
+  "name": "Property Units",
+  "naming_rule": "Expression (old style)",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Website Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "search_fields": "title__en_",
+  "show_name_in_global_search": 1,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "title__en_"
+}

@@ -1,0 +1,418 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-03-27 03:12:04.957221",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "website_status",
+  "website_logo",
+  "column_break_lpvm",
+  "support_email",
+  "sales_email",
+  "column_break_zzvf",
+  "sales_phone",
+  "support_phone",
+  "section_break_jyrx",
+  "hot_line",
+  "column_break_twis",
+  "home_image",
+  "column_break_xcal",
+  "banner_cta",
+  "section_break_zsvv",
+  "website_name__en_",
+  "column_break_lnya",
+  "website_name__ar_",
+  "column_break_jszp",
+  "default_language",
+  "section_break_ydqc",
+  "facebook",
+  "twitter",
+  "light_logo",
+  "column_break_rpna",
+  "linkedin",
+  "tiktok",
+  "dark_logo",
+  "column_break_auil",
+  "instagram",
+  "transparent_logo",
+  "seo_tab",
+  "google_analytics_key",
+  "column_break_evpi",
+  "google_dashboard_key",
+  "section_break_cyxb",
+  "home_keyword__en_",
+  "home_description__en_",
+  "property_keywords__en_",
+  "properties_description__en_",
+  "projects_keywords__en_",
+  "projects_description__en_",
+  "media_center_keywords__en_",
+  "media_center_description__en_",
+  "faq_keywords__en_",
+  "faq_description__en_",
+  "contact_us_keywords__en_",
+  "contact_us_description__en_",
+  "about_us_keywords__en_",
+  "about_us_description__en_",
+  "column_break_nrlm",
+  "home_keyword__ar_",
+  "home_description__ar_",
+  "property_keywords__ar_",
+  "properties_description__ar_",
+  "projects_keywords__ar_",
+  "projects_description__ar_",
+  "media_center_keywords__ar_",
+  "media_center_description__ar_",
+  "faq_keywords__ar_",
+  "faq_description__ar_",
+  "contact_us_keywords__ar_",
+  "contact_us_description__ar_",
+  "about_us_keywords__ar_",
+  "about_us_description__ar_"
+ ],
+ "fields": [
+  {
+   "fieldname": "website_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Website Status",
+   "options": "Active\nUnder Maintenance",
+   "reqd": 1
+  },
+  {
+   "fieldname": "website_logo",
+   "fieldtype": "Attach Image",
+   "label": "Website Logo"
+  },
+  {
+   "fieldname": "column_break_lpvm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email"
+  },
+  {
+   "fieldname": "sales_email",
+   "fieldtype": "Data",
+   "label": "Sales Email"
+  },
+  {
+   "fieldname": "column_break_zzvf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sales_phone",
+   "fieldtype": "Data",
+   "label": "Sales Phone"
+  },
+  {
+   "fieldname": "support_phone",
+   "fieldtype": "Data",
+   "label": "Support Phone"
+  },
+  {
+   "fieldname": "section_break_zsvv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "website_name__en_",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Website Name ( EN )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lnya",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "website_name__ar_",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Website Name ( AR )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_jszp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_language",
+   "fieldtype": "Select",
+   "label": "Default Language",
+   "options": "English\n\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+  },
+  {
+   "fieldname": "hot_line",
+   "fieldtype": "Data",
+   "label": "Hot Line"
+  },
+  {
+   "fieldname": "section_break_jyrx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_twis",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "home_image",
+   "fieldtype": "Attach Image",
+   "label": "Home Image"
+  },
+  {
+   "fieldname": "section_break_ydqc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "light_logo",
+   "fieldtype": "Attach Image",
+   "label": "Light Logo"
+  },
+  {
+   "fieldname": "column_break_rpna",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dark_logo",
+   "fieldtype": "Attach Image",
+   "label": "Dark Logo"
+  },
+  {
+   "fieldname": "column_break_auil",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transparent_logo",
+   "fieldtype": "Attach Image",
+   "label": "Transparent Logo"
+  },
+  {
+   "fieldname": "facebook",
+   "fieldtype": "Data",
+   "label": "Facebook"
+  },
+  {
+   "fieldname": "linkedin",
+   "fieldtype": "Data",
+   "label": "LinkedIn"
+  },
+  {
+   "fieldname": "instagram",
+   "fieldtype": "Data",
+   "label": "Instagram"
+  },
+  {
+   "fieldname": "twitter",
+   "fieldtype": "Data",
+   "label": "Twitter"
+  },
+  {
+   "fieldname": "seo_tab",
+   "fieldtype": "Tab Break",
+   "label": "SEO"
+  },
+  {
+   "fieldname": "google_analytics_key",
+   "fieldtype": "Data",
+   "label": "Google Analytics Key"
+  },
+  {
+   "fieldname": "section_break_cyxb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_nrlm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "home_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Home Description ( En )"
+  },
+  {
+   "fieldname": "home_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Home Description ( Ar )"
+  },
+  {
+   "fieldname": "properties_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Property Description ( En )"
+  },
+  {
+   "fieldname": "properties_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Property Description ( Ar )"
+  },
+  {
+   "fieldname": "projects_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Project Description ( En )"
+  },
+  {
+   "fieldname": "projects_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Project Description ( Ar )"
+  },
+  {
+   "fieldname": "media_center_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Media Center Description ( En )"
+  },
+  {
+   "fieldname": "media_center_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Media Center Description ( Ar )"
+  },
+  {
+   "fieldname": "faq_description__en_",
+   "fieldtype": "Small Text",
+   "label": "FAQ Description ( En )"
+  },
+  {
+   "fieldname": "faq_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "FAQ Description ( Ar )"
+  },
+  {
+   "fieldname": "contact_us_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Contact Us Description ( En )"
+  },
+  {
+   "fieldname": "contact_us_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Contact Us Description ( Ar )"
+  },
+  {
+   "fieldname": "about_us_description__en_",
+   "fieldtype": "Small Text",
+   "label": "About Us Description ( En )"
+  },
+  {
+   "fieldname": "about_us_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "About Us Description ( Ar )"
+  },
+  {
+   "fieldname": "home_keyword__en_",
+   "fieldtype": "Small Text",
+   "label": "Home Keywords ( En )"
+  },
+  {
+   "fieldname": "home_keyword__ar_",
+   "fieldtype": "Small Text",
+   "label": "Home Keywords ( Ar )"
+  },
+  {
+   "fieldname": "property_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "Property Keywords ( En )"
+  },
+  {
+   "fieldname": "property_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "Property Keywords ( Ar )"
+  },
+  {
+   "fieldname": "projects_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "Projects Keywords ( En )"
+  },
+  {
+   "fieldname": "projects_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "Projects Keywords ( Ar )"
+  },
+  {
+   "fieldname": "media_center_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "Media Center Keywords ( En )"
+  },
+  {
+   "fieldname": "media_center_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "Media Center Keywords ( Ar )"
+  },
+  {
+   "fieldname": "faq_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "FAQ Keywords ( En )"
+  },
+  {
+   "fieldname": "faq_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "FAQ Keywords ( Ar )"
+  },
+  {
+   "fieldname": "contact_us_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "Contact Us Keywords ( En )"
+  },
+  {
+   "fieldname": "contact_us_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "Contact Us Keywords ( Ar )"
+  },
+  {
+   "fieldname": "about_us_keywords__en_",
+   "fieldtype": "Small Text",
+   "label": "About Us Keywords ( En )"
+  },
+  {
+   "fieldname": "about_us_keywords__ar_",
+   "fieldtype": "Small Text",
+   "label": "About Us Keywords ( Ar )"
+  },
+  {
+   "fieldname": "column_break_evpi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "google_dashboard_key",
+   "fieldtype": "Data",
+   "label": "Google Dashboard Key"
+  },
+  {
+   "fieldname": "tiktok",
+   "fieldtype": "Data",
+   "label": "Tiktok"
+  },
+  {
+   "fieldname": "column_break_xcal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "banner_cta",
+   "fieldtype": "Attach Image",
+   "label": "CTA Banner"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-06-25 10:13:48.406102",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

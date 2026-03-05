@@ -1,0 +1,232 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "REAL-ESTATE-PROJ-.######",
+ "creation": "2025-05-07 07:11:26.046199",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project_name",
+  "column_break_muky",
+  "project_name__ar_",
+  "column_break_rxaw",
+  "area",
+  "section_break_ztem",
+  "location__en_",
+  "column_break_psfo",
+  "location__ar_",
+  "column_break_dkug",
+  "video",
+  "section_break_pggo",
+  "type",
+  "column_break_rgxj",
+  "status",
+  "column_break_kmsw",
+  "area_name",
+  "area_ar",
+  "section_break_qhib",
+  "description__en_",
+  "column_break_jfhy",
+  "description__ar_",
+  "section_break_kxdw",
+  "media",
+  "map_coordinates_tab",
+  "latitude",
+  "column_break_ommc",
+  "longitude"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Project Name ( En )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_muky",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project_name__ar_",
+   "fieldtype": "Data",
+   "label": "Project Name ( AR )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rxaw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Area",
+   "options": "Area",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_ztem",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "location__en_",
+   "fieldtype": "Data",
+   "label": "Location ( En )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_psfo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "location__ar_",
+   "fieldtype": "Data",
+   "label": "Location ( Ar )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_dkug",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "video",
+   "fieldtype": "Attach",
+   "label": "Video"
+  },
+  {
+   "fieldname": "section_break_pggo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Residential / \u0633\u0643\u0646\u064a\nCommercial / \u062a\u062c\u0627\u0631\u064a",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rgxj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Available / \u0645\u062a\u0648\u0641\u0631\nUnder construction / \u0642\u064a\u062f \u0627\u0644\u0623\u0646\u0634\u0627\u0621",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kmsw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "area.area_name__en_",
+   "fieldname": "area_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Area Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "area.area_name__ar_",
+   "fieldname": "area_ar",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Area ( Ar )"
+  },
+  {
+   "fieldname": "section_break_qhib",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description__en_",
+   "fieldtype": "Text Editor",
+   "label": "Description ( En )"
+  },
+  {
+   "fieldname": "column_break_jfhy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description__ar_",
+   "fieldtype": "Text Editor",
+   "label": "Description ( Ar )"
+  },
+  {
+   "fieldname": "section_break_kxdw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "media",
+   "fieldtype": "Table",
+   "label": "Media",
+   "options": "Project Gallary"
+  },
+  {
+   "fieldname": "map_coordinates_tab",
+   "fieldtype": "Tab Break",
+   "label": "Map Coordinates"
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Data",
+   "label": "Latitude",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ommc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Data",
+   "label": "Longitude",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-19 14:55:55.904240",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "Real Estate Project",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Website Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "project_name",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "project_name"
+}

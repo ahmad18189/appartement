@@ -1,0 +1,37 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"N3vN85va3Z\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Access</b><b></b></span>\",\"col\":12}},{\"id\":\"IV6R_fzA9l\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"About Us\",\"col\":3}}]",
+ "creation": "2025-04-04 06:37:27.885270",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "edit",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "About  US",
+ "links": [],
+ "modified": "2025-04-13 06:12:29.389419",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "About  US",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Dashboards",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 8.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "About Us",
+   "link_to": "About Us",
+   "type": "DocType"
+  }
+ ],
+ "title": "About  US"
+}

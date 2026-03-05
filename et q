@@ -1,0 +1,58 @@
+[33md8884fb[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mcreate_home_api_file[m[33m, [m[1;31mupstream/create_home_api_file[m[33m)[m feat: create get_all_area endpoint
+[33m6d6e5e0[m fix: create utils file
+[33m73bca6b[m feat(__init__): update version
+[33m70ac68e[m feat: create home_api file
+[33m5e14223[m[33m ([m[1;31mupstream/main[m[33m, [m[1;32mmake_unit_propert_type_select_once[m[33m, [m[1;32mmain[m[33m)[m Merge pull request #11 from narokamyraid199999/make_unit_propert_type_select_once
+[33m2304c23[m[33m ([m[1;31mupstream/make_unit_propert_type_select_once[m[33m)[m feat(__init__): update version
+[33m0659f46[m feat: make unit type selected once
+[33m84b01eb[m Merge pull request #10 from narokamyraid199999/add_field_to_unit_table
+[33m1875fd0[m[33m ([m[1;31mupstream/add_field_to_unit_table[m[33m, [m[1;32madd_field_to_unit_table[m[33m)[m feat(__init__): update version
+[33mdea681f[m feat: add field to unit table
+[33m1528d25[m Merge pull request #9 from narokamyraid199999/create_settings_table
+[33m2935413[m[33m ([m[1;31mupstream/create_settings_table[m[33m, [m[1;32mcreate_settings_table[m[33m)[m feat(__init__): update version
+[33mf5208d6[m feat: create settings table
+[33m5a64a84[m Merge pull request #8 from narokamyraid199999/update_unit_table
+[33m954a4db[m[33m ([m[1;31mupstream/update_unit_table[m[33m, [m[1;32mupdate_unit_table[m[33m)[m feat(__init__): update version
+[33mc9f0422[m feat: add video field to unit table
+[33m454b714[m Merge pull request #7 from narokamyraid199999/update_aria_table
+[33m61752c0[m[33m ([m[1;31mupstream/update_aria_table[m[33m, [m[1;32mupdate_aria_table[m[33m)[m feat(__init__): update version
+[33m47317ce[m feat: update area table
+[33m56dd64a[m Merge pull request #6 from narokamyraid199999/create_contact_info_and_update_tables
+[33m376c8e1[m[33m ([m[1;31mupstream/create_contact_info_and_update_tables[m[33m, [m[1;32mcreate_contact_info_and_update_tables[m[33m)[m feat(__init__): update version
+[33m07f3896[m feat: create company phone table
+[33mb61ff8c[m feat: create company email table
+[33m7ae7460[m feat: create contact info table
+[33m9e4873c[m feat: add forntend project to ignore file
+[33m88f5c9d[m feat: update contact us table
+[33m93a72ef[m Merge pull request #5 from narokamyraid199999/update_tables
+[33me0fa430[m[33m ([m[1;31mupstream/update_tables[m[33m, [m[1;32mupdate_tables[m[33m)[m feat: update property unit table
+[33md6a8a94[m feat : update unit gallary table
+[33m0a05ce5[m fix: delete project galary table
+[33mb42516c[m feat: update project table
+[33m26c8582[m feat: update media center table
+[33me41f1b2[m feat: update area table
+[33m599bab2[m feat(__init__): update version
+[33mdef4c07[m feat: udate project gallary table
+[33m98c915d[m Merge pull request #4 from narokamyraid199999/create_media_center_table_and_update_contact
+[33mc4ead92[m[33m ([m[1;31mupstream/create_media_center_table_and_update_contact[m[33m, [m[1;32mcreate_media_center_table_and_update_contact[m[33m)[m feat(__init__): update version
+[33m8d13f06[m feat: create media center table and update contact us table
+[33m9c8d536[m[33m ([m[1;32mcreate_static_pages_table[m[33m, [m[1;32mcreate_project_and_aria_tables[m[33m)[m Merge pull request #3 from narokamyraid199999/create_project_and_aria_tables
+[33m6dbadfc[m[33m ([m[1;31mupstream/create_project_and_aria_tables[m[33m)[m feat: update units table style
+[33m78fad80[m feat: create unit gallary table
+[33m990df48[m feat: create units table
+[33mca51485[m feat: update search and filter in area table
+[33m2e4f384[m feat: update project table
+[33mc896c15[m feat: create project galary table
+[33m59fc8ef[m feat(__init__): update version
+[33mbae48f1[m feat: create area table
+[33mb2a1255[m Merge pull request #2 from narokamyraid199999/create_contact_and_questions_tables
+[33m66b50e3[m[33m ([m[1;31mupstream/create_contact_and_questions_tables[m[33m, [m[1;32mcreate_contact_and_questions_tables[m[33m)[m feat: init project table
+[33mfbc2822[m feat: create contact us table
+[33mffbac5f[m feat: update about us table
+[33m6c9d8ea[m feat(__init__): update version
+[33me5a03e0[m feat: create about us table
+[33m485ec6f[m feat: create questions table
+[33m4bb0fac[m Merge pull request #1 from narokamyraid199999/main
+[33m9f09849[m feat(__init__): update version
+[33mdd887c6[m feat: create github action and project setup
+[33mf5125d2[m feat: Initialize App

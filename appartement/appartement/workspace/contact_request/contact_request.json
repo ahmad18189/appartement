@@ -1,0 +1,38 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"YLYj3pX2YZ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Access</b><b></b></span>\",\"col\":12}},{\"id\":\"opq_nnIEuM\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Contact Us\",\"col\":3}}]",
+ "creation": "2025-04-04 06:33:48.037253",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "comment",
+ "idx": 1,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Contact Request",
+ "links": [],
+ "modified": "2025-04-13 06:12:42.081843",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "Contact Request",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Dashboards",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 6.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Contact Us",
+   "link_to": "Contact Us",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Contact Request"
+}
