@@ -7,6 +7,7 @@ app_license = "mit"
 
 # Fixtures for migration: export all app data (use: bench export-fixtures --site dev1.milestoneksa.com)
 fixtures = [
+	"Number Card",
 	"Area",
 	"About Us",
 	"Company Email",

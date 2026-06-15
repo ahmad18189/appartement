@@ -151,6 +151,15 @@ onBeforeMount(() => {
     async (response) => {
       appartmentStore.settings = response.data.message.data.settings;
       state.icon_loader = false;
+      // Apply or remove Cairo font class based on setting (1, "1", or true from API)
+      const useCairo = appartmentStore.settings.use_cairo_font === 1
+        || appartmentStore.settings.use_cairo_font === "1"
+        || appartmentStore.settings.use_cairo_font === true;
+      if (useCairo) {
+        document.documentElement.classList.add("font-cairo");
+      } else {
+        document.documentElement.classList.remove("font-cairo");
+      }
       // Update head after settings are loaded
       updateHead();
 

@@ -181,7 +181,15 @@
               </li>
             </ul>
           </div>
-          <ul class="d-flex align-items-center gap-4">
+          <ul class="d-flex align-items-center gap-4 nav-right-actions">
+            <!-- Login -->
+            <li class="nav-login-li">
+              <a
+                href="/login"
+                class="btn btn-primary btn-sm nav-login-link"
+                style="font-size: clamp(0.875rem, 1.5vw, 1rem)"
+              >{{ t("nav_login") }}</a>
+            </li>
             <!-- Language Switcher -->
             <li>
               <span
@@ -445,5 +453,43 @@ const switchLanguage = () => {
 /* Remove any possible pointer-events issues */
 .nav-menu li a {
   pointer-events: auto !important;
+}
+
+/* Login button: responsive on small screens / phone so it doesn't overflow */
+.nav-login-li {
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.nav-login-link {
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+  .nav-right-actions {
+    gap: 0.5rem !important;
+  }
+
+  .nav-login-link {
+    padding: 0.3rem 0.5rem;
+    font-size: 0.8rem !important;
+    max-width: 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-right-actions {
+    gap: 0.35rem !important;
+  }
+
+  .nav-login-link {
+    padding: 0.25rem 0.4rem;
+    font-size: 0.75rem !important;
+    max-width: 90px;
+  }
 }
 </style>

@@ -1,0 +1,43 @@
+/* Cairo font + app font toggle. Controlled by Settings > Use Cairo Font. */
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+:root {
+  --app-font-family: "Noto Sans Arabic", sans-serif;
+}
+html.font-cairo {
+  --app-font-family: "Cairo", sans-serif;
+}
+
+/* When Cairo is enabled, override hardcoded Noto Sans Arabic so Cairo applies everywhere */
+html.font-cairo body,
+html.font-cairo [class^="noto-sans-arabic"],
+html.font-cairo h1,
+html.font-cairo h2,
+html.font-cairo h3,
+html.font-cairo h4,
+html.font-cairo h5,
+html.font-cairo h6,
+html.font-cairo p,
+html.font-cairo span,
+html.font-cairo div,
+html.font-cairo a,
+html.font-cairo li,
+html.font-cairo label,
+html.font-cairo input,
+html.font-cairo select,
+html.font-cairo button,
+html.font-cairo .nav-menu,
+html.font-cairo .hero-text-shadow,
+html.font-cairo .hero-responsive-title,
+html.font-cairo .hero-responsive-subtitle,
+html.font-cairo .form-control,
+html.font-cairo .form-floating label,
+html.font-cairo .header,
+html.font-cairo .header a,
+html.font-cairo .btn,
+html.font-cairo .hero-content,
+html.font-cairo .form-bottom-wrapper,
+html.font-cairo .sec-heading,
+html.font-cairo .nav-menus-wrapper {
+  font-family: var(--app-font-family) !important;
+}

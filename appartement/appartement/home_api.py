@@ -22,10 +22,13 @@ from appartement.appartement.validators import parms_validation
 @frappe.whitelist(allow_guest=True, methods=["GET"])
 def get_website_settings():
 	settings_doc = get_settings()
+	settings_dict = settings_doc.as_dict()
+	# Ensure use_cairo_font is always present (Check: 0 or 1) for frontend Cairo font toggle
+	settings_dict["use_cairo_font"] = 1 if settings_doc.get("use_cairo_font") else 0
 	frappe.local.response["http_status_code"] = frappe.response.get("http_status_code", 200)
 	return {
 		"status": {"message": "settings", "success": True, "code": 200},
-		"data": {"settings": settings_doc,},
+		"data": {"settings": settings_dict},
 	}
 
 

@@ -3,6 +3,7 @@ import { createHead } from "@vueuse/head";
 import { createI18n } from "vue-i18n";
 import App from "./App.vue";
 import router from "./router";
+import "./assets/css/app-font.css";
 import "./assets/css/styles.css";
 import "./assets/css/colors.css";
 import "./assets/css/rtl.css";
