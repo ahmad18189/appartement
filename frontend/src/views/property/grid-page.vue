@@ -206,9 +206,11 @@ import { useRoute } from "vue-router";
 import router from "@/router";
 import { useI18n } from "vue-i18n";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 import bg from "@/assets/img/realestate.png";
 
 const { t } = useI18n();
+usePageSeo("properties", t("nav_properties"));
 const { locale } = useI18n();
 const toast = useToast();
 const appartmentStore = useAppartmentStore();

@@ -49,7 +49,7 @@
                     :src="
                       appartmentStore.imageFormat(state.blogInfo?.thumbnail)
                     "
-                    alt="blog image"
+                    :alt="thumbnailAlt"
                   />
                 </div>
                 <div v-if="state.loader">
@@ -70,21 +70,13 @@
                       >{{ state.blogInfo.created_at }}</span
                     >
                   </div>
-                  <h4 class="bl-title">
-                    {{
-                      !state.isArabic
-                        ? state.blogInfo?.title__en_
-                        : state.blogInfo?.title__ar_
-                    }}
-                  </h4>
-                  <p
-                    v-html="
-                      !state.isArabic
-                        ? state.blogInfo.content__en_
-                        : state.blogInfo.content__ar_
-                    "
-                    class="text-dark my-3"
-                  ></p>
+                  <h1 class="bl-title article-h1">
+                    {{ articleH1 }}
+                  </h1>
+                  <div
+                    v-html="articleContent"
+                    class="article-content text-dark my-3"
+                  ></div>
                 </div>
               </div>
             </div>
@@ -117,6 +109,7 @@ import { useAppartmentStore } from "@/stores/Store";
 import { useI18n } from "vue-i18n";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useHead } from "@vueuse/head";
+import { buildArticleSeo } from "@/composables/usePageSeo";
 
 const { t } = useI18n();
 const toast = useToast();
@@ -136,40 +129,46 @@ const state = reactive({
   settings: computed(() => appartmentStore.settings || {}),
 });
 
-// Function to update head
+const blogIdentifier = computed(() => route.params.slug || route.params.id);
+
+const articleH1 = computed(() => {
+  if (!state.blogInfo || !Object.keys(state.blogInfo).length) return "";
+  const suffix = state.isArabic ? "__ar_" : "__en_";
+  return (
+    state.blogInfo[`h1${suffix}`] || state.blogInfo[`title${suffix}`] || ""
+  );
+});
+
+const articleContent = computed(() => {
+  if (!state.blogInfo) return "";
+  return state.isArabic
+    ? state.blogInfo.content__ar_
+    : state.blogInfo.content__en_;
+});
+
+const thumbnailAlt = computed(() => {
+  if (!state.blogInfo) return "blog image";
+  const suffix = state.isArabic ? "__ar_" : "__en_";
+  return (
+    state.blogInfo[`thumbnail_alt${suffix}`] ||
+    state.blogInfo[`title${suffix}`] ||
+    "blog image"
+  );
+});
+
 const updateHead = () => {
   if (!state.blogInfo || Object.keys(state.blogInfo).length === 0) return;
-
+  const seo = buildArticleSeo(
+    state.blogInfo,
+    state.settings,
+    appartmentStore,
+    state.isArabic
+  );
   useHead({
-    title: state.isArabic
-      ? `${state.settings.website_name__ar_ || ""} - ${
-          state.blogInfo?.title__ar_ || ""
-        }`
-      : `${state.settings.website_name__en_ || ""} - ${
-          state.blogInfo?.title__en_ || ""
-        }`,
-    meta: [
-      {
-        name: "description",
-        content: state.isArabic
-          ? state.blogInfo?.excerpt__ar_ ||
-            state.settings.blog_description__ar_ ||
-            ""
-          : state.blogInfo?.excerpt__en_ ||
-            state.settings.blog_description__en_ ||
-            "",
-      },
-      {
-        name: "keywords",
-        content: state.isArabic
-          ? state.settings.media_center_keywords__ar_ ||
-            state.settings.home_keyword__ar_ ||
-            ""
-          : state.settings.media_center_keywords__en_ ||
-            state.settings.home_keyword__en_ ||
-            "",
-      },
-    ],
+    title: seo.title,
+    meta: seo.meta,
+    link: seo.link,
+    script: seo.script,
   });
 };
 
@@ -194,7 +193,6 @@ const getBlogByName = async (blogName) => {
   );
 };
 
-// Watch for changes in blog data or language to update head
 watch(
   () => state.blogInfo,
   () => {
@@ -209,6 +207,16 @@ watch(
   () => {
     if (Object.keys(state.blogInfo).length > 0) {
       updateHead();
+    }
+  }
+);
+
+watch(
+  () => blogIdentifier.value,
+  async (value) => {
+    if (value) {
+      window.scrollTo(0, 0);
+      await getBlogByName(value);
     }
   }
 );
@@ -250,7 +258,7 @@ onMounted(async () => {
       }
     );
   }
-  await getBlogByName(route.params.id);
+  await getBlogByName(blogIdentifier.value);
 });
 </script>
 
@@ -290,17 +298,66 @@ onMounted(async () => {
   font-size: 0.9rem;
 }
 
+.article-h1,
 .bl-title {
-  margin: 0.5rem 0;
-  font-size: 1.5rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 2rem;
   color: #333;
+  line-height: 1.3;
 }
 
 .shadow {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
 }
 
-/* RTL override for page title alignment */
+.article-content :deep(p) {
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: #4e5c79;
+}
+
+.article-content :deep(h2),
+.article-content :deep(h3),
+.article-content :deep(h4) {
+  margin: 1.5rem 0 0.75rem;
+  color: #2c3e50;
+  line-height: 1.4;
+}
+
+.article-content :deep(ul),
+.article-content :deep(ol) {
+  margin-bottom: 1.25rem;
+  padding-inline-start: 1.5rem;
+  line-height: 1.8;
+}
+
+.article-content :deep(img) {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+
+.article-content :deep(iframe),
+.article-content :deep(video) {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+
+.article-content :deep(a) {
+  color: #bfa05d;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.article-content :deep(a:hover) {
+  color: #9a815a;
+}
+
 [dir="rtl"] .page-title-content {
   text-align: right;
 }

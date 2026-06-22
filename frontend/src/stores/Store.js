@@ -221,6 +221,17 @@ export const useAppartmentStore = defineStore("appartment", () => {
     }).format(price);
   };
 
+  const getPageSeo = (pageKey) => {
+    return Axios.request({
+      method: "get",
+      url: `${api_config.base_url}/api/method/appartement.appartement.home_api.get_page_seo_data?page_key=${pageKey}`,
+      headers: {
+        Accept: "application/json",
+        "X-Frappe-CSRF-Token": window.csrf_token,
+      },
+    });
+  };
+
   function delay(ms) {
     return new Promise((resolve) => setTimeout(resolve, ms * 1000));
   }
@@ -248,6 +259,7 @@ export const useAppartmentStore = defineStore("appartment", () => {
     imageFormat,
     getAboutUs,
     getProjectList,
+    getPageSeo,
     delay,
   };
 });

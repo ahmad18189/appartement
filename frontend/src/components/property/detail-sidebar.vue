@@ -104,6 +104,16 @@
                   }}</router-link
                 >
               </h4>
+              <div
+                v-if="item.project_name || item.project_name__ar_"
+                class="featured-project-name mb-1"
+              >
+                <i class="fa-solid fa-building me-1"></i>
+                {{ t("unit_project") }}:
+                {{
+                  !state.isArabic ? item.project_name : item.project_name__ar_
+                }}
+              </div>
               <span class="py-2"
                 ><i class="fa-solid fa-location-dot mx-2"></i
                 >{{
@@ -126,7 +136,7 @@
                   </div>
                 </div>
                 <div class="lists_property_price_value">
-                  <h4>{{ appartmentStore.priceFormat(item.price) }}</h4>
+                  <h4>{{ formatPropertyPrice(item, appartmentStore, state.isArabic, t) }}</h4>
                 </div>
               </div>
             </div>
@@ -144,6 +154,7 @@ import { useLanguageStore } from "@/stores/languageStore";
 import { useToast } from "primevue/usetoast";
 import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
+import { formatPropertyPrice } from "@/utils/property";
 
 const emit = defineEmits(["navigate"]);
 

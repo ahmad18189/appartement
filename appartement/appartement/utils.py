@@ -64,23 +64,36 @@ def get_cities():
 
 
 def find_blog(blog_name):
-	blog_doc = frappe.get_value(
+	"""Find a blog by document name or SEO slug."""
+	blog_doc = frappe.db.get_value(
 		"Media Center",
 		{"name": blog_name},
-		[
-			"name",
-			"title__en_",
-			"title__ar_",
-			"category",
-			"created_at",
-			"thumbnail",
-			"content__en_",
-			"content__ar_",
-		],
+		"*",
 		as_dict=True,
 	)
+
+	if not blog_doc:
+		blog_doc = frappe.db.get_value(
+			"Media Center",
+			{"slug__en_": blog_name},
+			"*",
+			as_dict=True,
+		)
+
+	if not blog_doc:
+		blog_doc = frappe.db.get_value(
+			"Media Center",
+			{"slug__ar_": blog_name},
+			"*",
+			as_dict=True,
+		)
+
 	if not blog_doc:
 		raise ValueError("invalid blog name")
+
+	if not blog_doc.get("published"):
+		raise ValueError("blog is not published")
+
 	return blog_doc
 
 
@@ -102,7 +115,10 @@ def find_property(name):
 
 def get_projects():
 	projects = frappe.get_all(
-		"Real Estate Project", fields=["project_name", "project_name__ar_"], limit_page_length=0
+		"Real Estate Project",
+		filters={"website_visible": 1},
+		fields=["project_name", "project_name__ar_"],
+		limit_page_length=0,
 	)
 	return projects
 
@@ -129,6 +145,10 @@ def get_areas_unit(area_name=None):
 			.select(
 				area.name.as_("area_name"), Count(unit.name).as_("unit_count")
 			)  # Select Area name and count of units
+			.where(
+				(project.website_visible == 1)
+				& (unit.property_status == "Submitted / فعال")
+			)
 			.groupby(area.name)  # Group by Area name to get the count of units for each area
 		)
 	else:
@@ -171,6 +191,14 @@ def get_valid_order_by(order_by_str):
 def get_about():
 	about_us_doc = frappe.get_single("About Us")
 	return about_us_doc.as_dict()
+
+
+def get_page_seo(page_key):
+	settings = get_settings()
+	for row in settings.get("website_seo_pages") or []:
+		if row.page_key == page_key:
+			return row.as_dict()
+	return {}
 
 
 def get_csrf():

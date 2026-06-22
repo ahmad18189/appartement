@@ -49,6 +49,19 @@
                       : propertyData?.title__ar_
                   }}</span>
                 </h3>
+                <router-link
+                  v-if="!loader && (propertyData?.project_name || propertyData?.project_name__ar_)"
+                  :to="`/project/${propertyData.project}`"
+                  class="unit-project-name d-inline-flex align-items-center mt-2 mb-1 text-decoration-none"
+                >
+                  <i class="fa-solid fa-building me-2"></i>
+                  <span class="unit-project-label">{{ t("unit_project") }}:</span>
+                  <span class="unit-project-value ms-1">{{
+                    !state.isArabic
+                      ? propertyData?.project_name
+                      : propertyData?.project_name__ar_
+                  }}</span>
+                </router-link>
                 <Skeleton
                   v-if="loader"
                   class="my-3"
@@ -65,10 +78,10 @@
                 >
                 <Skeleton v-if="loader" width="40%" height="1.7rem"></Skeleton>
                 <h3
-                  v-if="!loader && propertyData?.price"
+                  v-if="!loader && propertyData"
                   class="prt-price-fix text-primary mt-2"
                 >
-                  {{ appartmentStore.priceFormat(propertyData.price) }}
+                  {{ formatPropertyPrice(propertyData, appartmentStore, state.isArabic, t) }}
                 </h3>
                 <Skeleton
                   v-if="loader"
@@ -156,6 +169,7 @@ import { useAppartmentStore } from "@/stores/Store";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useI18n } from "vue-i18n";
 import { useHead } from "@vueuse/head";
+import { formatPropertyPrice } from "@/utils/property";
 
 const toast = useToast();
 
@@ -261,6 +275,25 @@ onMounted(async () => {
 /* Apply gold color to Property Title H3 */
 h3 {
   color: #a97c41; /* Match price color */
+}
+
+.unit-project-name {
+  color: #5c5c5c;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.unit-project-name:hover {
+  color: #a97c41;
+}
+
+.unit-project-label {
+  color: #888;
+}
+
+.unit-project-value {
+  color: #333;
+  font-weight: 600;
 }
 
 /* Apply gold color specifically to the price H3 */

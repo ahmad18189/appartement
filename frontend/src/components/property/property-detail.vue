@@ -477,6 +477,14 @@ const setPropertyFeatures = () => {
   item["Status"] = !state.isArabic
     ? props.item.status.split("/")[0].trim()
     : props.item.status.split("/")[1].trim();
+
+  if (props.item.reason__ar_ || props.item.reason__en_) {
+    const reasonLabel = state.isArabic ? "سبب عدم التوفر" : "Unavailability Reason";
+    item[reasonLabel] = state.isArabic
+      ? props.item.reason__ar_
+      : props.item.reason__en_;
+    translations[reasonLabel] = reasonLabel;
+  }
   item["Central Ac"] = props.item.central_ac
     ? state.isArabic
       ? "نعم"

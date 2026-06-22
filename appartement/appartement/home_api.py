@@ -12,6 +12,7 @@ from appartement.appartement.utils import (
 	get_cities,
 	get_contact_info,
 	get_details,
+	get_page_seo,
 	get_projects,
 	get_settings,
 	get_valid_order_by,
@@ -171,8 +172,18 @@ def get_properties(page=1, page_size=6, filters={}, order_by=""):
 		}
 
 
+@frappe.whitelist(allow_guest=True, methods=["GET"])
+def get_page_seo_data(page_key):
+	page_seo = get_page_seo(page_key)
+	frappe.local.response["http_status_code"] = frappe.response.get("http_status_code", 200)
+	return {
+		"status": {"message": "page seo", "success": True, "code": 200},
+		"data": {"page_seo": page_seo},
+	}
+
+
 @frappe.whitelist(allow_guest=True, methods=["POST"])
-def get_blogs(page=1, page_size=6):
+def get_blogs(page=1, page_size=6, category=None):
 	try:
 		parms_validation(page, page_size)
 	except ValueError as e:
@@ -183,15 +194,22 @@ def get_blogs(page=1, page_size=6):
 		}
 
 	limit_start = (page - 1) * page_size
+	filters = {"published": 1}
+	if category:
+		filters["category"] = ("like", f"%{category}%")
 
 	try:
 		blogs_names = frappe.get_all(
-			"Media Center", limit_page_length=page_size, limit_start=limit_start,
+			"Media Center",
+			filters=filters,
+			limit_page_length=page_size,
+			limit_start=limit_start,
+			order_by="created_at desc",
 		)
 
 		blogs = get_details(blogs_names, "Media Center")
 
-		total_count = frappe.db.count("Property Units")
+		total_count = frappe.db.count("Media Center", filters)
 
 		frappe.local.response["http_status_code"] = frappe.response.get("http_status_code", 200)
 		return {
@@ -201,7 +219,7 @@ def get_blogs(page=1, page_size=6):
 	except Exception as e:
 		frappe.local.response["http_status_code"] = frappe.response.get("http_status_code", 500)
 		return {
-			"status": {"message": "failed to get Property Units", "success": False, "code": 500},
+			"status": {"message": "failed to get blogs", "success": False, "code": 500},
 			"errors": {"message": f"{e}"},
 		}
 
@@ -240,13 +258,17 @@ def get_project_list(page=1, page_size=6):
 	limit_start = (page - 1) * page_size
 
 	try:
+		project_filters = {"website_visible": 1}
 		projects_names = frappe.get_all(
-			"Real Estate Project", limit_page_length=page_size, limit_start=limit_start,
+			"Real Estate Project",
+			filters=project_filters,
+			limit_page_length=page_size,
+			limit_start=limit_start,
 		)
 
 		projects = get_details(projects_names, "Real Estate Project")
 
-		total_count = frappe.db.count("Real Estate Project")
+		total_count = frappe.db.count("Real Estate Project", project_filters)
 
 		frappe.local.response["http_status_code"] = frappe.response.get("http_status_code", 200)
 		return {

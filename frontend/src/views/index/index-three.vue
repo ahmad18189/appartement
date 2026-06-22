@@ -104,10 +104,12 @@ import { useLanguageStore } from "@/stores/languageStore";
 
 import { useToast } from "primevue/usetoast";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 
 const { t } = useI18n();
 const toast = useToast();
 const languageStore = useLanguageStore();
+usePageSeo("home", t("nav_home"));
 const appartmentStore = useAppartmentStore();
 
 const state = reactive({

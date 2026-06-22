@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:reason_code",
+ "creation": "2026-06-22 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reason_code",
+  "column_break_rc",
+  "reason__en_",
+  "column_break_ra",
+  "reason__ar_",
+  "section_break_desc",
+  "description__en_",
+  "column_break_da",
+  "description__ar_"
+ ],
+ "fields": [
+  {
+   "fieldname": "reason_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reason Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_rc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason__en_",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reason ( EN )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ra",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason__ar_",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reason ( AR )",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_desc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description__en_",
+   "fieldtype": "Small Text",
+   "label": "Description ( EN )"
+  },
+  {
+   "fieldname": "column_break_da",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Description ( AR )"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-22 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Appartement",
+ "name": "Unit Unavailability Reason",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Website Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "reason__en_,reason__ar_",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "reason__ar_"
+}

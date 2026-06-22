@@ -5,3 +5,8 @@
 [post_model_sync]
 # Patches added in this section will be executed after doctypes are migrated
 appartement.patches.enable_cairo_font_default
+appartement.patches.migrate_media_center_seo
+appartement.patches.seed_unit_unavailability_reasons
+appartement.patches.seed_unit_status_email_template
+appartement.patches.seed_real_estate_project_codes
+appartement.patches.rename_units_to_pfn

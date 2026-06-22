@@ -56,6 +56,10 @@
   "contact_us_description__en_",
   "about_us_keywords__en_",
   "about_us_description__en_",
+  "blog_description__en_",
+  "blog_description__ar_",
+  "section_break_page_seo",
+  "website_seo_pages",
   "column_break_nrlm",
   "home_keyword__ar_",
   "home_description__ar_",
@@ -70,7 +74,18 @@
   "contact_us_keywords__ar_",
   "contact_us_description__ar_",
   "about_us_keywords__ar_",
-  "about_us_description__ar_"
+  "about_us_description__ar_",
+  "unit_status_email_tab",
+  "unit_status_email_subject__ar_",
+  "unit_status_email_title__ar_",
+  "column_break_use1",
+  "unit_status_email_include_summary",
+  "section_break_use2",
+  "unit_status_email_intro__ar_",
+  "section_break_use3",
+  "unit_status_email_summary_title__ar_",
+  "section_break_use4",
+  "unit_status_email_footer__ar_"
  ],
  "fields": [
   {
@@ -306,6 +321,27 @@
    "label": "About Us Description ( Ar )"
   },
   {
+   "fieldname": "blog_description__en_",
+   "fieldtype": "Small Text",
+   "label": "Blog Description ( En )"
+  },
+  {
+   "fieldname": "blog_description__ar_",
+   "fieldtype": "Small Text",
+   "label": "Blog Description ( Ar )"
+  },
+  {
+   "fieldname": "section_break_page_seo",
+   "fieldtype": "Section Break",
+   "label": "Page SEO Management"
+  },
+  {
+   "fieldname": "website_seo_pages",
+   "fieldtype": "Table",
+   "label": "Website SEO Pages",
+   "options": "Website SEO Page"
+  },
+  {
    "fieldname": "home_keyword__en_",
    "fieldtype": "Small Text",
    "label": "Home Keywords ( En )"
@@ -397,6 +433,69 @@
    "fieldname": "banner_cta",
    "fieldtype": "Attach Image",
    "label": "CTA Banner"
+  },
+  {
+   "fieldname": "unit_status_email_tab",
+   "fieldtype": "Tab Break",
+   "label": "Unit Status Email"
+  },
+  {
+   "default": "\u062a\u0642\u0631\u064a\u0631 \u062d\u0627\u0644\u0629 \u0627\u0644\u0648\u062d\u062f\u0627\u062a \u0627\u0644\u0639\u0642\u0627\u0631\u064a\u0629 \u2014 {website_name} \u2014 {date}",
+   "description": "Placeholders: {website_name}, {date}, {unit_count}, {project_count}",
+   "fieldname": "unit_status_email_subject__ar_",
+   "fieldtype": "Data",
+   "label": "Email Subject ( AR )"
+  },
+  {
+   "default": "\u062a\u0642\u0631\u064a\u0631 \u062d\u0627\u0644\u0629 \u0648\u062d\u062f\u0627\u062a \u0627\u0644\u0639\u0642\u0627\u0631\u0627\u062a",
+   "fieldname": "unit_status_email_title__ar_",
+   "fieldtype": "Data",
+   "label": "Email Title ( AR )"
+  },
+  {
+   "fieldname": "column_break_use1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "unit_status_email_include_summary",
+   "fieldtype": "Check",
+   "label": "Include Dynamic Summary"
+  },
+  {
+   "fieldname": "section_break_use2",
+   "fieldtype": "Section Break",
+   "label": "Introduction"
+  },
+  {
+   "default": "\u0645\u0631\u062d\u0628\u0627\u064b\u060c\n\n\u0641\u064a\u0645\u0627 \u064a\u0644\u064a \u0645\u0644\u062e\u0635 \u062d\u0627\u0644\u0629 {unit_count} \u0648\u062d\u062f\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0636\u0645\u0646 {project_count} \u0645\u0634\u0627\u0631\u064a\u0639 \u0628\u062a\u0627\u0631\u064a\u062e {date}:",
+   "description": "Placeholders: {website_name}, {date}, {unit_count}, {project_count}, {grid_url}, {dynamic_summary}, {dynamic_tables}",
+   "fieldname": "unit_status_email_intro__ar_",
+   "fieldtype": "Small Text",
+   "label": "Email Intro ( AR )"
+  },
+  {
+   "fieldname": "section_break_use3",
+   "fieldtype": "Section Break",
+   "label": "Summary Section"
+  },
+  {
+   "default": "\u0645\u0644\u062e\u0635 \u0633\u0631\u064a\u0639",
+   "fieldname": "unit_status_email_summary_title__ar_",
+   "fieldtype": "Data",
+   "label": "Summary Title ( AR )"
+  },
+  {
+   "fieldname": "section_break_use4",
+   "fieldtype": "Section Break",
+   "label": "Footer"
+  },
+  {
+   "default": "\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u062a\u0641\u0627\u0635\u064a\u0644\u060c \u064a\u0645\u0643\u0646\u0643\u0645 \u0632\u064a\u0627\u0631\u0629 \u0635\u0641\u062d\u0629 \u0627\u0644\u0648\u062d\u062f\u0627\u062a: {grid_url}",
+   "description": "Placeholders: {website_name}, {date}, {grid_url}, {dynamic_summary}, {dynamic_summary_text}",
+   "fieldname": "unit_status_email_footer__ar_",
+   "fieldtype": "Small Text",
+   "label": "Email Footer ( AR )"
   }
  ],
  "index_web_pages_for_search": 1,

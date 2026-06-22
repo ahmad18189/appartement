@@ -41,9 +41,9 @@
           </span>
           <span class="right">
             <router-link
-              @click="onNavigate(item.name)"
+              @click="onNavigate(getBlogSlug(item, state.isArabic))"
               class="feed-title title-size"
-              :to="`/blog-detail/${item.name}`"
+              :to="getBlogPath(item, state.isArabic)"
               >{{
                 !state.isArabic
                   ? item.title__en_?.slice(0, 40)
@@ -67,6 +67,7 @@ import { useToast } from "primevue/usetoast";
 import { useAppartmentStore } from "@/stores/Store";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useI18n } from "vue-i18n";
+import { getBlogPath, getBlogSlug } from "@/utils/blog";
 
 const { t } = useI18n();
 const emit = defineEmits(["navigate"]);

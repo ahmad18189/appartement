@@ -237,6 +237,7 @@ import { useI18n } from "vue-i18n";
 import { useAppartmentStore } from "@/stores/Store";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 import bg from "@/assets/img/aboutus.png";
 
 const appartmentStore = useAppartmentStore();
@@ -244,6 +245,7 @@ const languageStore = useLanguageStore();
 const toast = useToast();
 
 const { t } = useI18n();
+usePageSeo("about_us", t("about_summary_title"));
 
 const showVideo = ref(false);
 

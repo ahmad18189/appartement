@@ -5,8 +5,14 @@ const routes = [
   { path: "/about-us", component: () => import("@/views/about-us.vue") },
   { path: "/blog", component: () => import("@/views/blog/blog-page.vue") },
   {
+    path: "/blog/:slug",
+    component: () => import("@/views/blog/blog-detail.vue"),
+    name: "blogDetail",
+  },
+  {
     path: "/blog-detail/:id",
     component: () => import("@/views/blog/blog-detail.vue"),
+    name: "blogDetailLegacy",
   },
   { path: "/faq", component: () => import("@/views/faq-page.vue") },
   { path: "/contact", component: () => import("@/views/contact-page.vue") },

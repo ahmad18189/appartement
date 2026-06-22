@@ -19,7 +19,7 @@
     >
       <div class="blog-wrap-grid h-100 shadow">
         <div class="blog-thumb">
-          <router-link :to="`/blog-detail/${item.name}`"
+          <router-link :to="getBlogPath(item, state.isArabic)"
             ><img
               :src="appartmentStore.imageFormat(item.thumbnail)"
               class="img-fluid image-style"
@@ -34,7 +34,7 @@
         </div>
         <div class="blog-body">
           <h4 class="bl-title">
-            <router-link :to="`/blog-detail/${item.name}`">{{
+            <router-link :to="getBlogPath(item, state.isArabic)">{{
               !state.isArabic ? item.title__en_ : item.title__ar_
             }}</router-link>
           </h4>
@@ -48,7 +48,7 @@
             class="my-2"
           ></p>
           <router-link
-            :to="`/blog-detail/${item.name}`"
+            :to="getBlogPath(item, state.isArabic)"
             class="text-primary fw-medium"
             >{{ t("blog_continue_reading")
             }}<i
@@ -71,6 +71,7 @@ import { useToast } from "primevue/usetoast";
 import { useAppartmentStore } from "@/stores/Store";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useI18n } from "vue-i18n";
+import { getBlogPath } from "@/utils/blog";
 
 const { t } = useI18n();
 const toast = useToast();

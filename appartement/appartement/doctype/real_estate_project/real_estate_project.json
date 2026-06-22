@@ -10,6 +10,13 @@
   "column_break_muky",
   "project_name__ar_",
   "column_break_rxaw",
+  "erpnext_project",
+  "column_break_wvis",
+  "project_code",
+  "column_break_wvis2",
+  "website_link",
+  "column_break_rxaw2",
+  "website_visible",
   "area",
   "section_break_ztem",
   "location__en_",
@@ -57,6 +64,45 @@
   {
    "fieldname": "column_break_rxaw",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "erpnext_project",
+   "fieldtype": "Link",
+   "label": "ERPNext Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "column_break_wvis",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Used in unit naming P-F-N, e.g. M101 for Milestone-101",
+   "fieldname": "project_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Project Code ( P )"
+  },
+  {
+   "fieldname": "column_break_wvis2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "website_link",
+   "fieldtype": "Data",
+   "label": "Website Link",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rxaw2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "website_visible",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Website Visible"
   },
   {
    "fieldname": "area",

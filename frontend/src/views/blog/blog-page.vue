@@ -65,7 +65,7 @@
           >
             <div class="blog-wrap-grid h-100 shadow">
               <div class="blog-thumb">
-                <router-link :to="`/blog-detail/${item.name}`"
+                <router-link :to="getBlogPath(item, state.isArabic)"
                   ><img
                     :src="appartmentStore.imageFormat(item.thumbnail)"
                     class="img-fluid rounded-2 fixed-height"
@@ -81,7 +81,7 @@
               </div>
               <div class="blog-body">
                 <h4 class="bl-title">
-                  <router-link :to="`/blog-detail/${item.name}`">{{
+                  <router-link :to="getBlogPath(item, state.isArabic)">{{
                     !state.isArabic ? item.title__en_ : item.title__ar_
                   }}</router-link>
                 </h4>
@@ -94,7 +94,7 @@
                   class="my-2 blog-content-text-override"
                 ></p>
                 <router-link
-                  :to="`/blog-detail/${item.name}`"
+                  :to="getBlogPath(item, state.isArabic)"
                   class="text-primary fw-medium"
                   >{{ t("blog_continue_reading") }}
                   <i
@@ -183,6 +183,8 @@ import { useToast } from "primevue/usetoast";
 import { useI18n } from "vue-i18n";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
+import { getBlogPath } from "@/utils/blog";
 import bg from "@/assets/img/mediacenter.png";
 
 const { t } = useI18n();
@@ -217,8 +219,10 @@ const updateHead = () => {
         name: "description",
         content: state.isArabic
           ? state.settings.blog_description__ar_ ||
+            state.settings.media_center_description__ar_ ||
             state.settings.home_description__ar_
           : state.settings.blog_description__en_ ||
+            state.settings.media_center_description__en_ ||
             state.settings.home_description__en_,
       },
       {
@@ -232,6 +236,8 @@ const updateHead = () => {
     ],
   });
 };
+
+usePageSeo("blog", t("blog_title"));
 
 watch(
   () => state.settings,
@@ -253,7 +259,7 @@ const getBlogs = async () => {
     async (response) => {
       state.blogData = response.data.message.data.blogs;
       state.blogCount = response.data.message.data.total_count;
-      state.total_pages = Math.ceil(state.blogCount / state.page_size) / 2; // Calculate total pages
+      state.total_pages = Math.ceil(state.blogCount / state.page_size);
       state.loading = false;
     },
     () => {
@@ -328,7 +334,7 @@ onMounted(async () => {
           summary: "Settings error",
           detail: "Failed to get background image!",
           life: 3000,
-        });blog
+        });
       }
     );
   }

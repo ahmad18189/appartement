@@ -61,7 +61,7 @@ fixtures = [
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Settings": "public/js/settings.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -76,6 +76,10 @@ fixtures = [
 
 # application home page (will override Website Settings)
 home_page = "appartement"
+
+website_path_resolver = [
+	"appartement.appartement.website.resolve_path",
+]
 
 # website user home page (by Role)
 # role_home_page = {

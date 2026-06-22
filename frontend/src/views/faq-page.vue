@@ -211,6 +211,7 @@ import NavbarDark from "@/components/navbar/navbar-dark.vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";
 import { useI18n } from "vue-i18n";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 
 import { reactive, onMounted, computed, watch } from "vue";
 import { useAppartmentStore } from "@/stores/Store";
@@ -223,6 +224,7 @@ const appartmentStore = useAppartmentStore();
 const languageStore = useLanguageStore();
 
 const { t } = useI18n();
+usePageSeo("faq", t("faq_title"));
 const state = reactive({
   settings: {},
   questions: { general: [], payment: [], upgrade: [] },

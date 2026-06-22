@@ -40,7 +40,7 @@
                 >{{ propertyTypeFormat(item.unit_feature) }}</span
               >
             </div>
-            <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
               <h4 class="listing-name fw-semibold fs-5 mb-2 mt-3">
                 <router-link
                   :to="{ name: 'singleProperty', params: { id: item?.name } }"
@@ -49,14 +49,18 @@
                   }}</router-link
                 >
               </h4>
-              <router-link :to="`/project/${item.project}`" class="mb-2 mt-4">
-                <p>
-                  {{
-                    !state.isArabic ? item.project_name : item.project_name__ar_
-                  }}
-                </p>
-              </router-link>
             </div>
+            <router-link
+              v-if="item.project_name || item.project_name__ar_"
+              :to="`/project/${item.project}`"
+              class="unit-project-name d-inline-flex align-items-center mb-2 text-decoration-none"
+            >
+              <i class="fa-solid fa-building me-2"></i>
+              <span class="unit-project-label">{{ t("unit_project") }}:</span>
+              <span class="unit-project-value ms-1">{{
+                !state.isArabic ? item.project_name : item.project_name__ar_
+              }}</span>
+            </router-link>
 
             <div
               class="prt-location text-muted-2 d-flex align-items-center mt-1"
@@ -99,7 +103,7 @@
       >
         <div class="listing-short-detail-flex">
           <div class="listing-card-info-price m-0">
-            {{ appartmentStore.priceFormat(item.price) }}
+            {{ formatPropertyPrice(item, appartmentStore, state.isArabic, t) }}
           </div>
         </div>
         <div class="footer-flex">
@@ -146,6 +150,7 @@ import {
 } from "vue";
 import map from "@/assets/img/svg/map-1.svg";
 import { useI18n } from "vue-i18n";
+import { formatPropertyPrice } from "@/utils/property";
 
 import $ from "jquery";
 import "slick-carousel";
@@ -310,6 +315,26 @@ h4.listing-name a {
   background-clip: text;
   color: transparent;
   display: inline; /* Adjust display if needed */
+}
+
+.unit-project-name {
+  color: #5c5c5c;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.unit-project-name:hover {
+  color: #bfa05d;
+}
+
+.unit-project-label {
+  color: #888;
+  font-weight: 400;
+}
+
+.unit-project-value {
+  color: #333;
+  font-weight: 600;
 }
 
 /* Apply gold gradient to property price H6 */

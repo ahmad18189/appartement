@@ -15,6 +15,54 @@
     "created_at",
     "column_break_eqnn",
     "thumbnail",
+    "section_break_publish",
+    "published",
+    "column_break_pub1",
+    "published_on",
+    "section_break_excerpt",
+    "excerpt__en_",
+    "column_break_ex1",
+    "excerpt__ar_",
+    "section_break_slug",
+    "slug__en_",
+    "column_break_slug1",
+    "slug__ar_",
+    "seo_tab",
+    "h1__en_",
+    "column_break_h1",
+    "h1__ar_",
+    "section_break_meta",
+    "meta_title__en_",
+    "column_break_meta1",
+    "meta_title__ar_",
+    "section_break_meta_desc",
+    "meta_description__en_",
+    "column_break_meta2",
+    "meta_description__ar_",
+    "section_break_keyword",
+    "focus_keyword__en_",
+    "column_break_kw1",
+    "focus_keyword__ar_",
+    "section_break_advanced_seo",
+    "canonical_url",
+    "column_break_adv1",
+    "robots",
+    "section_break_og",
+    "og_title__en_",
+    "column_break_og1",
+    "og_title__ar_",
+    "section_break_og_desc",
+    "og_description__en_",
+    "column_break_og2",
+    "og_description__ar_",
+    "section_break_og_img",
+    "og_image",
+    "column_break_og3",
+    "schema_markup",
+    "section_break_thumb_alt",
+    "thumbnail_alt__en_",
+    "column_break_alt1",
+    "thumbnail_alt__ar_",
     "section_break_pmmm",
     "content__en_",
     "column_break_wsri",
@@ -62,8 +110,243 @@
       "reqd": 1
     },
     {
-      "fieldname": "section_break_pmmm",
+      "fieldname": "section_break_publish",
+      "fieldtype": "Section Break",
+      "label": "Publishing"
+    },
+    {
+      "default": "1",
+      "fieldname": "published",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Published"
+    },
+    {
+      "fieldname": "column_break_pub1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "published_on",
+      "fieldtype": "Date",
+      "label": "Published On"
+    },
+    {
+      "fieldname": "section_break_excerpt",
+      "fieldtype": "Section Break",
+      "label": "Excerpt"
+    },
+    {
+      "fieldname": "excerpt__en_",
+      "fieldtype": "Small Text",
+      "label": "Excerpt ( EN )"
+    },
+    {
+      "fieldname": "column_break_ex1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "excerpt__ar_",
+      "fieldtype": "Small Text",
+      "label": "Excerpt ( AR )"
+    },
+    {
+      "fieldname": "section_break_slug",
+      "fieldtype": "Section Break",
+      "label": "SEO Slug"
+    },
+    {
+      "description": "Used in public URL: /blog/{slug}",
+      "fieldname": "slug__en_",
+      "fieldtype": "Data",
+      "label": "Slug ( EN )",
+      "unique": 1
+    },
+    {
+      "fieldname": "column_break_slug1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "description": "Used in public URL when Arabic language is active",
+      "fieldname": "slug__ar_",
+      "fieldtype": "Data",
+      "label": "Slug ( AR )",
+      "unique": 1
+    },
+    {
+      "fieldname": "seo_tab",
+      "fieldtype": "Tab Break",
+      "label": "SEO"
+    },
+    {
+      "fieldname": "h1__en_",
+      "fieldtype": "Data",
+      "label": "H1 ( EN )"
+    },
+    {
+      "fieldname": "column_break_h1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "h1__ar_",
+      "fieldtype": "Data",
+      "label": "H1 ( AR )"
+    },
+    {
+      "fieldname": "section_break_meta",
+      "fieldtype": "Section Break",
+      "label": "Meta Tags"
+    },
+    {
+      "fieldname": "meta_title__en_",
+      "fieldtype": "Data",
+      "label": "Meta Title ( EN )"
+    },
+    {
+      "fieldname": "column_break_meta1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "meta_title__ar_",
+      "fieldtype": "Data",
+      "label": "Meta Title ( AR )"
+    },
+    {
+      "fieldname": "section_break_meta_desc",
       "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "meta_description__en_",
+      "fieldtype": "Small Text",
+      "label": "Meta Description ( EN )"
+    },
+    {
+      "fieldname": "column_break_meta2",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "meta_description__ar_",
+      "fieldtype": "Small Text",
+      "label": "Meta Description ( AR )"
+    },
+    {
+      "fieldname": "section_break_keyword",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "focus_keyword__en_",
+      "fieldtype": "Data",
+      "label": "Focus Keyword ( EN )"
+    },
+    {
+      "fieldname": "column_break_kw1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "focus_keyword__ar_",
+      "fieldtype": "Data",
+      "label": "Focus Keyword ( AR )"
+    },
+    {
+      "fieldname": "section_break_advanced_seo",
+      "fieldtype": "Section Break",
+      "label": "Advanced SEO"
+    },
+    {
+      "fieldname": "canonical_url",
+      "fieldtype": "Data",
+      "label": "Canonical URL"
+    },
+    {
+      "fieldname": "column_break_adv1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "default": "Index",
+      "fieldname": "robots",
+      "fieldtype": "Select",
+      "label": "Robots",
+      "options": "Index\nNoindex"
+    },
+    {
+      "fieldname": "section_break_og",
+      "fieldtype": "Section Break",
+      "label": "Open Graph"
+    },
+    {
+      "fieldname": "og_title__en_",
+      "fieldtype": "Data",
+      "label": "OG Title ( EN )"
+    },
+    {
+      "fieldname": "column_break_og1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "og_title__ar_",
+      "fieldtype": "Data",
+      "label": "OG Title ( AR )"
+    },
+    {
+      "fieldname": "section_break_og_desc",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "og_description__en_",
+      "fieldtype": "Small Text",
+      "label": "OG Description ( EN )"
+    },
+    {
+      "fieldname": "column_break_og2",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "og_description__ar_",
+      "fieldtype": "Small Text",
+      "label": "OG Description ( AR )"
+    },
+    {
+      "fieldname": "section_break_og_img",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "og_image",
+      "fieldtype": "Attach Image",
+      "label": "OG Image"
+    },
+    {
+      "fieldname": "column_break_og3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "schema_markup",
+      "fieldtype": "Code",
+      "label": "Schema Markup",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "section_break_thumb_alt",
+      "fieldtype": "Section Break",
+      "label": "Image Alt Text"
+    },
+    {
+      "fieldname": "thumbnail_alt__en_",
+      "fieldtype": "Data",
+      "label": "Thumbnail Alt ( EN )"
+    },
+    {
+      "fieldname": "column_break_alt1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "thumbnail_alt__ar_",
+      "fieldtype": "Data",
+      "label": "Thumbnail Alt ( AR )"
+    },
+    {
+      "fieldname": "section_break_pmmm",
+      "fieldtype": "Section Break",
+      "label": "Content"
     },
     {
       "fieldname": "content__en_",
@@ -92,7 +375,7 @@
   ],
   "index_web_pages_for_search": 1,
   "links": [],
-  "modified": "2025-04-24 12:23:04.603509",
+  "modified": "2026-06-15 19:00:00.000000",
   "modified_by": "Administrator",
   "module": "Appartement",
   "name": "Media Center",
@@ -124,7 +407,7 @@
       "write": 1
     }
   ],
-  "search_fields": "title__en_",
+  "search_fields": "title__en_,slug__en_,slug__ar_",
   "show_name_in_global_search": 1,
   "sort_field": "modified",
   "sort_order": "DESC",

@@ -55,9 +55,11 @@ import { useAppartmentStore } from "@/stores/Store";
 import { useToast } from "primevue/usetoast";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 import bg from "@/assets/img/Projects.png";
 
 const { t } = useI18n();
+usePageSeo("projects", t("nav_projects"));
 const appartmentStore = useAppartmentStore();
 const toast = useToast();
 const languageStore = useLanguageStore();

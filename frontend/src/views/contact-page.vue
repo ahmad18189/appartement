@@ -185,9 +185,11 @@ import { useAppartmentStore } from "@/stores/Store";
 import { useI18n } from "vue-i18n";
 import { useLanguageStore } from "@/stores/languageStore";
 import { useHead } from "@vueuse/head";
+import { usePageSeo } from "@/composables/usePageSeo";
 import bg from "@/assets/img/contactus.png";
 
 const { t, local } = useI18n();
+usePageSeo("contact", t("nav_contact"));
 const toast = useToast();
 const appartmentStore = useAppartmentStore();
 const languageStore = useLanguageStore();
